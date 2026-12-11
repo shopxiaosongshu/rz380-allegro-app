@@ -1,6 +1,6 @@
-# rz380_allegro Integration
+# camera_allegro_api Integration
 
-- **Application**: `rz380_allegro`
+- **Application**: `camera_allegro_api`
 - **Version**: `1.0.0`
 - **Purpose**: Internal Allegro store management, order monitoring, and catalog synchronization.
 - **API Platform**: Allegro REST API (`https://api.allegro.pl`)
